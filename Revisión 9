@@ -1,0 +1,149 @@
+La arquitectura jurídica es sólida y ordenada. Pero hoy el expediente **no cumple el contenido mínimo de prefactibilidad**, porque falta todo el componente económico.
+ Además tiene cinco problemas estructurales que conviene resolver antes de gastar el Tranche 1. Varios de los hallazgos de abajo no los tocó ninguna de las 8 revisiones previas.
+## 0. Control de versiones
+
+Confirmo el hallazgo de la Revisión 8. Los archivos del zip siguen en el estado anterior a las Revisiones 3–7, y los parches no están aplicados:
+
+- La prefactibilidad todavía dice "5% fijo".
+- La matriz dice "R-12 cerrado, 100% descartada".
+- Tres documentos citan la "Cláusula 6.5", que no existe: la minuta llega hasta 6.4.
+- La Revisión 6 es copia de la 5, con otra fecha.
+- No hay CHANGELOG en el zip.
+
+Hay que consolidar antes de circular el expediente.
+
+## 1. Hallazgos críticos
+
+**1. Falta el núcleo económico.** No hay tarifas, ingresos, OPEX, EBITDA, TIR/VPN, costo de capital, impuestos ni fuentes y usos. El modelo está en "Carpeta reservada" (Anexo 10). El decreto exige en prefactibilidad estimación de costos, de ingresos, de costos de capital y deuda, y de impuestos, además de un estudio de demanda con sustento metodológico y un cronograma. El numeral 5 del artículo 2.2.2.1.5.2 y el numeral 2 piden estas estimaciones, el estudio de demanda con metodología y el cronograma general. Además:
+
+- Los $15.350M son 7.250 + 4.300 + 3.800. Esos $3.800M equivalen exactamente a 19 años × $200M, es decir, sin indexar, aunque el anexo dice "indexados". No se sabe si las cifras están en pesos reales o nominales.
+- Los usos de fondos omiten el estudio de factibilidad, el capital de trabajo y el fondeo del mecanismo del 76%.
+
+**2. Umbral de 6.000 SMMLV y unidades funcionales.** Con el SMMLV 2026 en $1.750.905, 6.000 SMMLV son unos $10.505M.
+
+- El CapEx inicial ($7.250M, ≈4.141 SMMLV) queda por debajo del umbral. Los $15.350M lo superan solo si se suman reinversiones, y por cerca de un 46%, no "ampliamente" como dicen la prefactibilidad y R-16. Hay que documentar qué rubros computan como valor del contrato.
+- La minuta (Cl. 3 y 7.4) basa la retribución en unidades funcionales. El decreto exige que cada unidad funcional tenga una inversión de al menos 100.000 SMLMV (≈$175.000M), que el proyecto esté totalmente estructurado y que el sector apruebe. Aquí cada UF vale una fracción de eso. Ese diseño no es viable tal como está.
+- Si el umbral no se sostiene, la APP no aplica. Se perdería la ruta de adjudicación directa al originador.
+
+**3. Plazo y mecanismos de compensación.**
+
+- La minuta pone 29 años y permite prórrogas de hasta 20%, que serían ~5,8 años. Pero la ley fija 30 años como máximo incluidas prórrogas, así que quedaría ~1 año de holgura.
+- Los documentos dicen "improrrogable/absoluto", pero la ley admite más de 30 años con concepto previo favorable del CONPES.
+- Además, solo se permiten adiciones y prórrogas después de los primeros 3 años y antes de las 3/4 partes del plazo.
+- Entonces el mecanismo (a) de la Cl. 13, ampliar el plazo, no sirve para los riesgos de entrega y construcción, que son justamente los que la sustentación dice que dominan la canasta. Verifica la vigencia de estos artículos con la Ley 1882/2018 (es el pendiente 4, que nadie ha cerrado).
+
+**4. Cronograma inviable y desfasado.** Hoy es 3-dic-2026 y el teaser proyecta Concejo en noviembre y firma en mayo–julio de 2027.
+
+- La entidad tiene 3 meses para pronunciarse sobre la prefactibilidad. La factibilidad la entrega el originador en el plazo que fije la entidad (máx. 2 años). Luego vienen audiencia pública, aprobación de la valoración de contingentes por la Hacienda territorial, concepto de Planeación y 4 meses de publicación en SECOP (prorrogables 2).
+- Mi estimación: el contrato se firmaría en 2028 como pronto.
+- Las elecciones territoriales son el 31 de octubre de 2027, para el periodo 2028–2031. La alcaldía actual no estará para firmar.
+- La Ley de Garantías prohíbe la contratación directa 4 meses antes de las elecciones, o sea desde ~julio de 2027. La adjudicación directa al originador, si nadie manifiesta interés, podría caer en esa restricción. Hay que consultarlo.
+- Falta además el estado de la radicación: no hay constancia SECOP/RUAPP ni fecha, y el reloj de los 3 meses puede estar corriendo ya.
+
+**5. Permiso de vertimientos.**
+
+- La Res. 1910/2022 vence el 16-may-2027. La renovación debe pedirse en el primer trimestre del último año de vigencia. Eso fue aprox. mayo–agosto de 2026, y nada en la sala dice que se haya hecho.
+- La estrategia del documento era evitar un permiso nuevo. Hay que consultar a CORTOLIMA ya, porque probablemente se necesite uno nuevo.
+- "Suspendido por inactividad" no es una figura que se sustente en el documento. "Derecho adquirido cedible" tampoco, ni se aporta la resolución.
+- R-27 y la sustentación dicen que el permiso de cauce del Corral 2 "ya fue obtenido", sin soporte. Además, "meandro artificial previamente inducido" sugiere una intervención pasada en un cauce, con posible riesgo sancionatorio.
+
+**6. Secuencia técnica y sanitaria incoherente.**
+
+- Según la Cl. 3 y el hito H-5, la operación comercial arranca a los 19 meses solo con UF-1. La PTAR (UF-2) y la cadena de frío (UF-3) quedan para después, pero no se puede operar sin tratamiento de vertimientos y sin refrigeración de canales. R-31 promete frío "desde el Día 1".
+- H-2 pide radicar la autorización INVIMA a los 3 meses, con la planta sin construir.
+- El concepto sanitario provisional de 24 meses viene de un régimen de transición del Decreto 1975/2019. Hay que validar con INVIMA que aplica a una planta reabierta tras cierre.
+- Faltan el estado de inscripción/autorización de la planta y su posición en el Plan de Racionalización departamental. Existe además la categoría autoconsumo con distribución local, así que la premisa de "Categoría Nacional" debe sustentarse.
+
+**7. Demanda y "monopolio".**
+
+- 165.488 cabezas × 12–18% asume que el 100% de la saca llega a la planta. Con solo los municipios a ≤40 km (66.413 cabezas) la cobertura es 35–52%. Esto ya lo señaló la Revisión 7.
+- Siguen sin aparecer: la fuente ICA, los competidores (Honda, Ibagué y otros), la tarifa frente a la competencia y el histórico real de faenamiento de la planta, que sería la mejor evidencia.
+- El teaser dice "monopolio sanitario" y "exclusividad operativa", mientras la minuta (Cl. 14.3) dice expresamente "no confiere exclusividad". Hay que alinear todo a la minuta.
+
+**8. Predio y pasivos.**
+
+- La cabida: 1.035 m² titulados frente a ~3.000 m² de huella, y el certificado de tradición es de 2018.
+- El plan de reconciliación lista la PTAR y el biodigestor como parte de la huella existente, y son obras futuras.
+- R-42 (litigio con el operador anterior) aparece solo en la matriz. No está en el teaser ni en la canasta de la sustentación, y puede implicar pasivos laborales o contractuales.
+- Faltan: vivero (acta de restitución), ficha catastral, avalúo, respuesta de EMSER/Celsia, certificación DANCP y ESA Fase I. El "antecedente de uso industrial" no sustituye la certificación de consulta previa.
+- El NIT del Municipio aparece como 800.100.061-0 en las certificaciones de la Alcaldía y como 890.702.040-3 en el documento de CORTOLIMA. Hay que verificarlo contra el RUT.
+
+**9. Admisibilidad.**
+
+- No pueden presentarse iniciativas que no estén previstas en el Plan Plurianual de Inversiones o en algún instrumento de planificación de la entidad. No hay evidencia de que el proyecto esté en el Plan de Desarrollo de Líbano. Es causal de no presentación.
+- Falta el certificado de existencia y representación legal. El acta es "para uso interno" (2 de 2 miembros) y aprueba documentos v4 (prefactibilidad y "token-plan") que no están en la sala.
+- El líder debe mantener la mayor participación hasta la firma. El esquema con vehículo extranjero, IED y tokenización debe quedar en un organigrama ya.
+- La capacidad financiera ($2.000M / $7.250M) no tiene soporte. Ojo: la Revisión 8 la ubica en el numeral 1.2 del art. 2.2.2.1.5.2. Según el texto vigente, la entidad define la capacidad y la experiencia requeridas en su respuesta (art. 2.2.2.1.5.4) y se acreditan en factibilidad (art. 2.2.2.1.5.5). Lo correcto es pedirlas por escrito a la Alcaldía.
+
+## 2. Incoherencias entre documentos
+
+| Tema | Dice A | Dice B |
+|---|---|---|
+| Vigencias futuras | Prefactibilidad: "cero vigencias" | Teaser: Concejo vota "autorización de vigencias futuras" |
+| Exclusividad | Teaser/estructura: "exclusividad", "monopolio" | Minuta Cl. 14.3: sin exclusividad |
+| Riesgo talud (R-01) | Matriz: "Compartido" | Sustentación: privado lo absorbe todo |
+| Permiso cauce | R-01: Municipio "facilita" | R-27 y sustentación: "ya obtenido" |
+| Empleo local | Plan social: 80% | R-11: 85% |
+| Mecanismo del 76% | Sustentación: "COP 400M / 580M" | Eso es la valoración; el 76% sería ≈ COP 304M / 441M |
+| Conteo de riesgos | Matriz: 25 privados / 8 compartidos / 6 públicos | Conteo real: 24 / 7 / 3 y 5 mixtos |
+| Cadenas de valor | Teaser: "4 cadenas" | Tabla: 5 líneas; el CapEx descrito no incluye render ni plasma |
+| Selección | Concejo/minuta: "licitación" | Decreto: selección abreviada de menor cuantía con precalificación; el originador mejora oferta si obtuvo al menos 90% del mejor puntaje |
+| Fases | F1–F7 | Tranche 2 financia F1–F6 |
+| Riesgo de demanda | R-24: Baja / "cobertura 87–131%" | Captura real no acreditada |
+
+## 3. Citas normativas a corregir
+
+- El art. 2.2.2.1.4.3 que se cita para el costo de ciclo de vida es el de valor del contrato en **iniciativa pública**.
+- "Art. 2.2.2.1.5.2 núm. 1.1" para capacidad: ese numeral es la identificación del originador.
+- "Art. 2.2.1.1.1.5.2 §2.5" para experiencia: es contratación general, no APP.
+- En la estructura institucional, el "Acuerdo de condiciones" no es el art. 2.2.2.1.5.7: ese artículo trata de adquisición de estudios.
+- "Derecho de preferencia para igualar" no es la figura. Ver la fila de selección en la tabla anterior.
+- Verificar los artículos de la Ley 1508 que cita la minuta (Cl. 5, 10, 23).
+
+## 4. Prefactibilidad frente al contenido mínimo
+
+| Requisito (art. 2.2.2.1.5.2) | Estado |
+|---|---|
+| Originador, líder, estructura asociativa | Parcial |
+| Existencia y representación legal | Falta |
+| Diagnóstico con justificación | Parcial (informe de la Gobernación de 2024 y "LOD 500" no están anexados) |
+| Estudio de demanda con metodología | Parcial / débil |
+| Cronograma general y plan de inversiones | Falta |
+| Estudios de ingeniería anexados | Falta |
+| Cronograma de estudios y diseños | Falta |
+| Estructura de la transacción | Parcial |
+| Factores sociales, ambientales, prediales | Parcial |
+| Costos de inversión, O&M | Parcial (solo CapEx) |
+| Ingresos, costo de capital, impuestos | Falta |
+| Mitigación de riesgos y suficiencia | Parcial (cualitativa; aceptable en esta etapa) |
+
+## 5. Decisiones antes de pasar a factibilidad
+
+1. **Go/no-go del umbral y del régimen.** Sustentar con la Alcaldía qué cuenta como valor del contrato. Si no alcanza, evaluar otra figura (concesión de la Ley 80, o dimensionamiento mayor).
+2. **Rediseñar el esquema de retribución.** Eliminar las UF como base y usar hitos de puesta en servicio.
+3. **Recalendarizar.** Empezar por el permiso de vertimientos y el INVIMA, y reordenar para que PTAR y frío precedan la operación.
+4. **Plazo.** Decidir si se pide plazo superior a 30 años con CONPES o se rediseña la compensación sin depender de prórrogas.
+5. **Contraprestación.** El 5% del EBITDA no define EBITDA (Cl. 9), puede ser cero en los primeros años y es manipulable. Evaluar un mínimo fijo o un porcentaje sobre ingresos.
+6. **Dimensionamiento.** Con captura probable de 35–52% en la zona cercana, evaluar un diseño modular: arrancar con ~40 reses/día y dejar el resto como opción.
+7. **Tarifas.** La Cl. 8.3 (ajuste automático "sin acto administrativo") debe validarse: la competencia tarifaria suele estar en el Municipio.
+8. **Secuencia con el Concejo.** Pedir la autorización cuando ya existan condiciones finales, para no tener que repetirla. Confirmar qué pasó en noviembre.
+
+## 6. Alcance de factibilidad: ajustes
+
+El documento de alcance cubre bien F1–F7, pero omite entregables que exige el decreto para factibilidad:
+
+- Evaluación costo-beneficio y evaluación socioeconómica de la población afectada y beneficiada.
+- Análisis de amenazas y vulnerabilidad (riesgo de desastres).
+- Modelo financiero en hoja de cálculo con manual.
+- Cuantificación del valor de los estudios, que es la base del reembolso.
+- Declaración juramentada y manifestación de inhabilidades.
+- Valoración del aporte en especie certificada por la entidad.
+- Insumos para el concepto de justificación de la APP y para la valoración de contingentes (a cargo de Hacienda y Planeación municipales).
+
+Lo que sí agregaría: ESA Fase I, estudio de títulos y catastral completo, y evaluación estructural antes de definir el CapEx. Falta también presupuesto y cronograma de la propia factibilidad.
+
+## 7. Próximos 30 / 60 / 90 días
+
+- **30 días:** aplicar los parches de las Revisiones 3–7; confirmar radicación y constancia; consultar a CORTOLIMA y al INVIMA; pedir por escrito a la Alcaldía la capacidad y la experiencia exigidas; verificar la inclusión en el Plan de Desarrollo; aclarar el NIT.
+- **60 días:** modelo financiero preliminar con tarifas y supuestos; estudio de captura de demanda (cartas de ganaderos, competidores, histórico de la planta); renovar la certificación de contratación; certificado de tradición vigente y ficha catastral.
+- **90 días:** decisión go/no-go sobre umbral, esquema de retribución y dimensionamiento; reescribir minuta y plazos; cronograma realista con hitos electorales.
